@@ -1,0 +1,11 @@
+{
+  "pck_name": "WormBorder",
+  "id": "WormBorder",
+  "name": "Worm Border - Ancient Frame for All Cards",
+  "author": "Boninall",
+  "description": "Makes all cards use the Ancient (worm) border frame.\n\n让所有卡牌都使用远古（虫）边框。",
+  "version": "0.2.0",
+  "has_pck": true,
+  "has_dll": true,
+  "affects_gameplay": false
+}
